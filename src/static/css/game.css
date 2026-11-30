@@ -5,21 +5,33 @@ body {
     padding: 30px;
 }
 
+.container {
+    width: 50%;
+    margin-left: 25%;
+}
+
+@media (max-width: 800px) {
+    .container {
+        width: 100%;
+        margin-left: 0;
+    }
+}
+
 input {
+    box-sizing: border-box;
     background: #333333;
     caret-color: white;
-    caret-shape: underscore;
     border: 1px solid gray;
     color: lightblue;
     font-family: "Space Mono", monospace;
     font-size: 1.2em;
     margin: 1em 0;
-
+    border-radius: 10px;
+    padding-left: 10px;
+    width: 100%;
 }
 
-input:focus,
-select:focus,
-textarea:focus {
+input:focus {
     outline: none;
 }
 
