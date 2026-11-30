@@ -9,9 +9,6 @@ $( document ).ready(function() {
         event.preventDefault();
         submitCommand($('#command').val());
     });
-    $('.standard-command-button').on('click', ({ currentTarget }) => {
-        submitCommand(currentTarget.innerText);
-    });
 });
 
 const submitCommand = (content) => {
