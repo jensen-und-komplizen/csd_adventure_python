@@ -35,7 +35,7 @@ class Loo(AbstractRoom):
 
     def get_detailed_description(self):
         return f"""You see a pretty dirty {self.door}, with some nasty {self.jokes} on it. There are three pieces of {self.toilet_paper} on the ground. Next to you are a {self.coin} and a few {self.magazines}. \n
-        In your pocket you find a card that says you are a pathetic scrum developer, PSD"""
+        In your pocket you find a card that says you are a Pathetic Scrum Developer (PSD)."""
 
     def handle_command(self, command):
         command_lower = command.lower()
