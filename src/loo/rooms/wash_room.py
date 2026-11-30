@@ -27,7 +27,7 @@ class WashRoom(AbstractRoom):
         return f"""You see a {self.coin} on the floor. \n
         You also see an incredibly nasty sink with an undefinable substance in it. Ew! \n
         You notice a {self.dod} on the door. \n
-        On the other side of the room you see two doors, one {self.door} to the hallway and another one to the loo. \n
+        On one side of the room you see a {self.door} to the hallway and another one to the loo is behind you. \n
         Oh, and there's a {self.blockchain} in the corner. Interesting.."""
 
     def handle_command(self, command):
