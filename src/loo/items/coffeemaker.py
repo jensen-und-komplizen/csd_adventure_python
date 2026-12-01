@@ -44,7 +44,7 @@ class CoffeeMaker(CommandLister):
                         return False
                     return self.brew()
                 else:
-                    self.error = "There is no cup the machine"
+                    self.error = "There is no cup in the machine"
                     return False
                 return self.brew()
             else:

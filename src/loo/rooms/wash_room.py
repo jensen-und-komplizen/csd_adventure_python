@@ -12,7 +12,7 @@ class WashRoom(AbstractRoom):
                         message="hands washed?" + "\n" + "paper towels in bin?" + "\n" + "toilet flushed?")
         
         self.blockchain = Item(name="blockchain", 
-                        message="Nice, now I have a blockchain in my pocket. Maybe I will become a Crpyto millionaire?!")
+                        message="Nice, now I have a blockchain in my pocket. Maybe I will become a Crypto millionaire?!")
         
         self.coin = Item(name="coin", 
                         message="Eww, that wasn't a coin?!")

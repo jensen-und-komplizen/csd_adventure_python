@@ -58,7 +58,7 @@ class TestCoffeeMaker(unittest.TestCase):
         self.coffeemaker.connect_power()
         self.coffeemaker.add_coffee_beans()
         self.assertFalse(self.coffeemaker.make_coffee())
-        self.assertTrue(re.match(self.coffeemaker.error, "There is no cup the machine"))
+        self.assertTrue(re.match(self.coffeemaker.error, "There is no cup in the machine"))
 
     def test_coffeemaker_cannot_make_coffee_without_water(self):
         self.coffeemaker.connect_power()
