@@ -13,8 +13,9 @@ In order to be able to follow this tutorial you need to have to install the foll
 1. Install Python version 3.11
 2. Run `python3 -m venv venv` to create the virtualenv
 3. Activate venv: `source venv/bin/activate`
-4. Install needed dependencies (venv activated) by running: `pip install -e .`
-5. Run local flask development server: `flask run` (if you get any "used port"-error, you can change the port by setting the `--port=XXXX` argument like i.e. `flask run --port=5001`) or use the entryfile like "bash entry.sh"
+4. Upgrade pip (venv activated): `python -m pip install --upgrade pip` (older pip versions fail on step 5 with `File "setup.py" or "setup.cfg" not found`)
+5. Install needed dependencies (venv activated) by running: `pip install -e .`
+6. Run local flask development server: `flask run` (if you get any "used port"-error, you can change the port by setting the `--port=XXXX` argument like i.e. `flask run --port=5001`) or use the entryfile like "bash entry.sh"
 
 ## Server Setup
 run bash start.sh or bash restart.sh to make the web app persistent as a service.
