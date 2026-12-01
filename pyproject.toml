@@ -7,7 +7,7 @@ authors = [
 ]
 description = "This is the loo adventure based on an idea by Falk Kühnel"
 readme = "README.md"
-requires-python = ">=3.7"
+requires-python = ">=3.10"
 dependencies = [
   "flask >= 2.3.2",
   "python-dotenv >= 1.0.0",

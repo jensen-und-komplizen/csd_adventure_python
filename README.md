@@ -11,7 +11,7 @@ In order to be able to follow this tutorial you need to have to install the foll
 ## Step 01 - Local Setup Instructions
 
 1. Install Python version 3.11
-2. Run `python3 -m venv venv` to create the virtualenv
+2. Run `python3.11 -m venv venv` to create the virtualenv (check with `python --version` after activating; Python 3.9 shipped with macOS will not work)
 3. Activate venv: `source venv/bin/activate`
 4. Upgrade pip (venv activated): `python -m pip install --upgrade pip` (older pip versions fail on step 5 with `File "setup.py" or "setup.cfg" not found`)
 5. Install needed dependencies (venv activated) by running: `pip install -e .`
