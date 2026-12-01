@@ -5,7 +5,7 @@ from src.loo.items.item import Item
 class Loo(AbstractRoom):
 
     _MAGAZINES_COMMANDS = ["look at magazines", "magazines", "look magazines"]
-    _LOOK_DOOR_COMMANDS = ["look at the door", "look door", "view door"]
+    _LOOK_DOOR_COMMANDS = ["look at dirty door", "look at the door", "look door", "view door"]
     _LOOK_TOILET_PAPER_COMMANDS = ["look at toilet paper", "look toilet paper"]
     _PICK_TOILET_PAPER_COMMANDS = ["pick up toilet paper", "pick toilet paper"]
     _DOOR_COMMANDS = ["go through door", "go door"]
